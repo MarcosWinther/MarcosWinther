@@ -58,6 +58,12 @@ Projeto de Engenharia de Dados que demonstra a construção de um fluxo ETL, int
 
 <br>
 
+## 🐍 Contribuições
+
+![GitHub Contribution Snake](./assets/github-contribution-grid-snake.svg)
+
+<br>
+
 ## 🎓 Formação acadêmica
 
 - **Bacharelado em Sistemas de Informação** — ILES ULBRA (2016–2020)
