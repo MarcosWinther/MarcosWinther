@@ -84,7 +84,7 @@ Atualmente, direciono essa experiência para minha evolução profissional em En
 ## 📫 Contato
 
 - **GitHub:** [https://www.github.com/MarcosWinther](https://www.github.com/MarcosWinther)
-- **LinkedIn:** [[https://www.linkedin.com/in/marcoswinthersilva/](https://www.linkedin.com/in/marcoswinthersilva/)]
+- **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/marcoswinthersilva/)
 
 ---
 
